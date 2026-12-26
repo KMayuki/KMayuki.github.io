@@ -9,56 +9,41 @@
 <meta property="og:description" content="彭 博のポートフォリオ。ブラウザで遊べる自作ゲームを紹介しています。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kmayuki.github.io/">
-<meta property="og:image" content="https://kmayuki.github.io/assets/share.jpg">
+<meta property="og:image" content="https://kmayuki.github.io/assets/share.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#dd3a26">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/head-ja.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#070c12">
+<link rel="icon" href="assets/icon.svg?v=2" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/name.woff2" as="font" type="font/woff2" crossorigin>
 <script>// 默认日文；?lang=zh 可以直接发中文版链接，切换过会记住
 try { const l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'); if (l && l.startsWith('zh')) document.documentElement.lang = 'zh-CN' } catch {}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="stage" aria-hidden="true"><div class="s-hero" style="opacity:1"><video muted loop playsinline preload="none"></video></div><div class="s-works"></div><div class="s-detail"></div></div>
+<canvas class="drift" aria-hidden="true"></canvas>
 <header class="top">
-  <a class="brand" href="#">彭 博<span class="ja">ポートフォリオ</span><span class="zh">作品集</span></a>
-  <button type="button" class="back" hidden><i></i><span class="ja">作品一覧へ戻る</span><span class="zh">返回作品列表</span></button>
+  <a class="brand" href="#"><span class="ja">彭 博</span><span class="zh">彭博</span><span><span class="ja">ポートフォリオ</span><span class="zh">作品集</span></span></a>
+  <button type="button" class="hex lit back" hidden><i></i><span class="ja">作品一覧へ戻る</span><span class="zh">返回作品列表</span></button>
   <div class="lang"><button type="button" data-lang="ja">日本語</button><button type="button" data-lang="zh-CN">中文</button></div>
 </header>
 
 <main id="home">
   <section class="hero">
-    <div class="plane"><svg class="tone" aria-hidden="true"></svg></div>
-    <div class="who">
-      <h1 aria-label="彭 博">
-        <svg viewBox="-24 0 2090 1010" aria-hidden="true">
-          <defs>
-            <path id="n" d="M565 238Q728 172 850 55L975 165Q896 244 816 297Q735 350 625 395L535 250H390V275H545V400H50V275H205V250H30V120H205V60H390V120H565ZM302 802Q332 732 352 660H237Q267 732 285 785L170 822Q214 816 302 802ZM536 902Q274 957 40 980L25 840Q60 836 128 828Q108 769 80 700L218 660H70V420H525V531Q719 456 860 315L985 425Q900 512 813 572Q726 631 610 680L525 550V660H395L515 690Q501 733 485 770L560 755L564 805Q726 734 865 605L990 720Q900 809 808 870Q715 930 590 980ZM375 560V520H220V560ZM1564 480H1495V510H1564ZM1744 480V510H1820V480ZM1564 405V375H1495V405ZM1744 405H1820V375H1744ZM1584 893 1525 975Q1415 893 1340 845L1396 770H1300V640H1725V615H1495H1345V275H1564V250H1300V115H1564V45H1744V115H1807Q1803 104 1796 86Q1788 67 1785 60L1920 35Q1935 68 1953 115H2010V250H1744V275H1975V615H1910V640H2010V770H1910V795Q1910 845 1909 872Q1908 900 1900 924Q1893 949 1885 958Q1877 968 1854 976Q1832 983 1808 984Q1785 985 1740 985Q1705 985 1590 980ZM1325 280V430H1275V980H1100V430H1045V280H1100V60H1275V280ZM1690 840Q1716 840 1720 836Q1725 831 1725 805V770H1501Q1553 804 1596 836Q1653 840 1690 840Z"/>
-            <clipPath id="cn"><use href="#n"/></clipPath>
-            <clipPath id="low"><path id="cut" d="M-60 640L2100 420V1100H-60z"/></clipPath>
-          </defs>
-          <use href="#n" class="cast"/>
-          <use href="#n" class="ink"/>
-          <g clip-path="url(#cn)">
-            <rect x="-60" y="-60" width="2200" height="1150" class="s1"/><use href="#n" class="lit b1"/>
-            <g clip-path="url(#low)"><rect x="-60" y="-60" width="2200" height="1150" class="s2"/><use href="#n" class="lit b2"/></g>
-          </g>
-        </svg>
-      </h1>
-      <p class="yomi ja">ほう はく</p>
-      <p class="idea"><span class="ja">思いついたら、すぐAIで形にする。<br>触って、確かめて、また直す。</span><span class="zh">有想法，马上用 AI 做出来。<br>做完再试，再调整。</span></p>
-    </div>
-    <div class="facts">
+    <div class="name"><h1>彭 博</h1><p class="orn"><svg viewBox="0 0 46 16" aria-hidden="true"><path d="M2 8l6-6 6 6-6 6zM9 8l6-6 6 6-6 6zM26 8l4-4 4 4-4 4z"/><path d="M39 8l3-3 3 3-3 3z" fill="currentColor"/></svg><b><span class="ja">ほう はく</span><span class="zh">PENG BO</span></b><svg viewBox="0 0 46 16" aria-hidden="true"><path d="M2 8l6-6 6 6-6 6zM9 8l6-6 6 6-6 6zM26 8l4-4 4 4-4 4z"/><path d="M39 8l3-3 3 3-3 3z" fill="currentColor"/></svg></p></div>
+    <p class="idea"><span class="ja"><span><em>思</em>いついたら、</span><span>すぐ<em>AI</em>で形にする。</span><span>触って、確かめて、また直す。</span></span><span class="zh"><span><em>有</em>想法，</span><span>马上用 <em>AI</em> 做出来。</span><span>做完再试，再调整。</span></span></p>
+    <div class="facts panel">
       <dl>
         <div><dt><span class="ja">経歴</span><span class="zh">经历</span></dt><dd><span class="ja">中国でゲームプランナーとして勤務</span><span class="zh">在中国做过游戏策划</span></dd></div>
         <div><dt><span class="ja">来日</span><span class="zh">来日</span></dt><dd><span class="ja">2023年（在日3年以上）</span><span class="zh">2023 年（在日三年多）</span></dd></div>
         <div><dt><span class="ja">言語</span><span class="zh">语言</span></dt><dd><span class="ja">日本語 N1、中国語（母語）</span><span class="zh">日语 N1、中文（母语）</span></dd></div>
         <div><dt>AI</dt><dd><span class="ja">Claude、GPT などを日常的に使用</span><span class="zh">日常熟练使用 Claude、GPT 等</span></dd></div>
       </dl>
-      <a class="cel mail" href="mailto:kousakamayuki@gmail.com"><small><span class="ja">メールで連絡する</span><span class="zh">发邮件联系</span></small><b>kousakamayuki@gmail.com</b></a>
+      <a class="hex mail" href="mailto:kousakamayuki@gmail.com"><small><span class="ja">メールで連絡する</span><span class="zh">发邮件联系</span></small><b>kousakamayuki@gmail.com</b></a>
     </div>
+    <a class="hex down" href="#works"><span class="ja">作品を見る</span><span class="zh">看作品</span><i></i></a>
   </section>
   <section class="works" id="works">
-    <h2 class="tab"><span class="ja">作品</span><span class="zh">作品</span></h2>
+    <h2 class="head"><span class="orn"><svg viewBox="0 0 46 16" aria-hidden="true"><path d="M2 8l6-6 6 6-6 6zM9 8l6-6 6 6-6 6zM26 8l4-4 4 4-4 4z"/><path d="M39 8l3-3 3 3-3 3z" fill="currentColor"/></svg><b class="grad" aria-hidden="true">WORKS</b><svg viewBox="0 0 46 16" aria-hidden="true"><path d="M2 8l6-6 6 6-6 6zM9 8l6-6 6 6-6 6zM26 8l4-4 4 4-4 4z"/><path d="M39 8l3-3 3 3-3 3z" fill="currentColor"/></svg></span><small>作品</small></h2>
     <div class="grid"></div>
   </section>
 </main>
