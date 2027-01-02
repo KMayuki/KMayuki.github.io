@@ -58,7 +58,7 @@ window.WORKS = [
       [['制作体制', '制作'], ['個人制作（企画・実装・AI活用）', '个人独立制作（策划、开发、AI 辅助）']],
       [['動作環境', '平台'], ['ブラウザ（PC・スマートフォン）', '浏览器（电脑、手机）']],
       [['使用技術', '技术'], ['Three.js、GLSL、JavaScript', 'Three.js、GLSL、JavaScript']],
-      [['対応言語', '语言'], ['中国語', '中文']],
+      [['対応言語', '语言'], ['日本語、中国語、英語', '日、中、英']],
     ],
     links: [
       { url: 'https://kousakamayuki.itch.io/megaride', label: ['itch.io で遊ぶ', '在 itch.io 试玩'], primary: true },
